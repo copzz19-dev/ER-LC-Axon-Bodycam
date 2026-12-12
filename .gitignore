@@ -1,0 +1,10 @@
+# Recordings and media (don't upload these)
+*.mp4
+*.wav
+axon_logo.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
